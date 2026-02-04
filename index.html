@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 1 - Personal Profile Webpage</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+
+</head>
+<body>
+   
+    <header class="header">
+
+        <div class="title">
+            <div class="circle"></div>
+            <span class="name">
+                Amritansh Shrivastva 
+            </span>
+            <span class="profession">
+                Web Developer
+            </span>
+        </div>
+        <nav class="navbar">
+            <a href="index.html" onclick="index()">Home</a>
+            <a href="about.html" onclick= "about()">About Me</a>
+
+        </nav>
+    </header>
+    <div class="main">
+        <div class="image">
+            <img src="image.jpg" alt="">
+        </div>
+
+        <div class="content">
+            <div class="greet">
+                <h1>  Hello </h1>
+            </div>
+            <div class="greet-2">
+                <h3> About Me </h3>
+                <p>I’m Amritansh Shrivastva, a BCA student and aspiring Web Developer with a strong interest in building clean, responsive, and user-friendly websites. I enjoy turning ideas into interactive designs using HTML, CSS, and JavaScript, and I’m constantly learning new techniques to improve both functionality and user experience. For me, web development is not just about writing code—it’s about creating meaningful digital experiences that look good and work smoothly across all devices.
+                </p>
+                <p>To know more about me, click the button below.</p>
+                <button class="btn" onclick="goToAbout()">
+                    Know More About Me
+                </button>
+            </div>
+        </div>
+    </div>
+
+</body>
+<script src="script.js"></script>
+</html>
